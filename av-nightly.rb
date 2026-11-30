@@ -5,13 +5,13 @@
 class AvNightly < Formula
   desc ""
   homepage "https://aviator.co"
-  version "0.1.56-rc1-nightly"
+  version "0.1.57-rc1-nightly"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aviator-co/av/releases/download/v0.1.56-rc1-nightly/av_0.1.56-rc1-nightly_darwin_x86_64.tar.gz"
-      sha256 "bdd786fe5043997369ba51d0b89ec250913b8f750c21f724f72f1b81471e5944"
+      url "https://github.com/aviator-co/av/releases/download/v0.1.57-rc1-nightly/av_0.1.57-rc1-nightly_darwin_x86_64.tar.gz"
+      sha256 "e5e69fe7f19da05efe159cff15b1e20163fcfcfa431da29cf83757bc838bf656"
 
       define_method(:install) do
         bin.install "av"
@@ -20,8 +20,8 @@ class AvNightly < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aviator-co/av/releases/download/v0.1.56-rc1-nightly/av_0.1.56-rc1-nightly_darwin_arm64.tar.gz"
-      sha256 "fc19dc2d48596fa3aa6d0ac5a0a6f9c9b1ed14c47b38356b2616fc683340b1a8"
+      url "https://github.com/aviator-co/av/releases/download/v0.1.57-rc1-nightly/av_0.1.57-rc1-nightly_darwin_arm64.tar.gz"
+      sha256 "82bd194602034cb27fa277852f0527a661aaefd728e926c095803bfb407d8aa6"
 
       define_method(:install) do
         bin.install "av"
@@ -33,8 +33,8 @@ class AvNightly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aviator-co/av/releases/download/v0.1.56-rc1-nightly/av_0.1.56-rc1-nightly_linux_x86_64.tar.gz"
-      sha256 "4c0409558e0473444aec6cbff563754a8b569f5eb38ac7e725e8c2a3febded2d"
+      url "https://github.com/aviator-co/av/releases/download/v0.1.57-rc1-nightly/av_0.1.57-rc1-nightly_linux_x86_64.tar.gz"
+      sha256 "41ace4afb273baed47c6f7f5cf116bb94af1e6de06d0b1148cc0778a670d2751"
       define_method(:install) do
         bin.install "av"
         man.install Dir["man/*"]
@@ -42,8 +42,8 @@ class AvNightly < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aviator-co/av/releases/download/v0.1.56-rc1-nightly/av_0.1.56-rc1-nightly_linux_arm64.tar.gz"
-      sha256 "afde12d108aea4192db13cdf72309ecd76a2737304eb5ec834ae539559eadbfc"
+      url "https://github.com/aviator-co/av/releases/download/v0.1.57-rc1-nightly/av_0.1.57-rc1-nightly_linux_arm64.tar.gz"
+      sha256 "c050119255fd93cfaf55515acdac787d9b69cf552e9add0ef59fd845d9734db3"
       define_method(:install) do
         bin.install "av"
         man.install Dir["man/*"]
