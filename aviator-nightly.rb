@@ -5,13 +5,13 @@
 class AviatorNightly < Formula
   desc "CLI tool to submit verifications and create runbooks on Aviator (nightly build)."
   homepage "https://aviator.co"
-  version "0.0.45-rc1-nightly"
+  version "0.0.46-rc1-nightly"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.45-rc1-nightly/aviator-cli_0.0.45-rc1-nightly_darwin_x86_64.tar.gz"
-      sha256 "3d4a682ec2ef273a70a68509ecd66d0ae4e74b58aaf473e7ec04bc07febf5319"
+      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.46-rc1-nightly/aviator-cli_0.0.46-rc1-nightly_darwin_x86_64.tar.gz"
+      sha256 "665ddcdd35ab2d1def490c43b11ca7612f14746f54ff624dc561876c7d738132"
 
       define_method(:install) do
         bin.install "aviator"
@@ -19,8 +19,8 @@ class AviatorNightly < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.45-rc1-nightly/aviator-cli_0.0.45-rc1-nightly_darwin_arm64.tar.gz"
-      sha256 "d3fa3160647f1ee984d04a4da98197af56d43224c0c57470870257a9fa568bef"
+      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.46-rc1-nightly/aviator-cli_0.0.46-rc1-nightly_darwin_arm64.tar.gz"
+      sha256 "a6c10cc456d3151211492b40116c9bee5cb6ea16771f41c9a13a2d09ab4477dd"
 
       define_method(:install) do
         bin.install "aviator"
@@ -31,16 +31,16 @@ class AviatorNightly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.45-rc1-nightly/aviator-cli_0.0.45-rc1-nightly_linux_x86_64.tar.gz"
-      sha256 "22bf639e17df1f2729ca9237c6f4b658b50e917684a6162101b50c728b76318c"
+      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.46-rc1-nightly/aviator-cli_0.0.46-rc1-nightly_linux_x86_64.tar.gz"
+      sha256 "ef873eae5185346ff3b878bdb7fde61b0479bb71cd5e45beb96d0db307b5e9ee"
       define_method(:install) do
         bin.install "aviator"
         generate_completions_from_executable(bin/"aviator", "completion", shells: [:bash, :zsh, :fish])
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.45-rc1-nightly/aviator-cli_0.0.45-rc1-nightly_linux_arm64.tar.gz"
-      sha256 "27b240f2a5d903e3ba28abae2cc6ac76cbced2ed8d8ba007327da668acbbf989"
+      url "https://github.com/aviator-co/aviator-cli/releases/download/v0.0.46-rc1-nightly/aviator-cli_0.0.46-rc1-nightly_linux_arm64.tar.gz"
+      sha256 "b307a25576fe1a16f8b0ab68254a4b030a30665ffe06b81bd908e219bd1eb1bc"
       define_method(:install) do
         bin.install "aviator"
         generate_completions_from_executable(bin/"aviator", "completion", shells: [:bash, :zsh, :fish])
